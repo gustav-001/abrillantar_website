@@ -5,7 +5,8 @@ Website for **Abrillantar**, a window cleaning company in Sleidinge (Evergem), B
 It's a plain HTML/CSS site with no WordPress, no build step and no database. It replaces the old WordPress site and reuses its text, logos and photos.
 
 ```
-index.html              the whole site (one page: About, Services, Sectors, Regions, Gallery, Contact)
+index.html              the whole site in English (one page: About, Services, Sectors, Regions, Gallery, Contact)
+nl/index.html           the same page in Dutch (served at /nl/)
 contact/index.html      redirect so the old /contact/ link keeps working
 404.html                "page not found"
 assets/css/style.css    all styling (colours at the top)
@@ -25,9 +26,9 @@ python3 -m http.server 8000
 
 ## Changing things
 
-- **Text, phone numbers, email:** edit `index.html` (search for the text you want to change).
+- **Text, phone numbers, email:** edit `index.html` (search for the text you want to change). Make the same change in `nl/index.html` so both languages stay in step.
 - **Colours:** the variables at the top of `assets/css/style.css`.
-- **Add a photo:** put it in `assets/img/work/` (max ~1400 px wide), then copy one of the `<a>…</a>` lines in the Gallery section.
+- **Add a photo:** put it in `assets/img/work/` (max ~1400 px wide), then copy one of the `<a>…</a>` lines in the Gallery section, in both `index.html` and `nl/index.html` (in the Dutch page the paths start with `../`).
 
 Push to GitHub and the site updates automatically (once hosting is connected, see below).
 
@@ -73,4 +74,5 @@ Don't cancel the Webdata hosting package until email has been moved or the packa
 - [ ] **Texts**: I wrote the About, Services, Sectors and Regions texts from the photos and the old site. Check that the services and regions are correct.
 - [ ] **Client logos**: confirm these are (still) clients and that showing their logo is OK.
 - [ ] **WhatsApp**: buttons for Serge and Julian. Remove them if they don't use WhatsApp for work.
-- [ ] **Language**: the old site was English. Most customers in Oost-Vlaanderen will search in Dutch, so a Dutch version would help with Google.
+- [ ] **Dutch texts** (`nl/index.html`): have a native speaker read them through.
+- [ ] **Default language**: English is at `/` and Dutch at `/nl/`. Most customers in Oost-Vlaanderen search in Dutch, so consider swapping them (Dutch at `/`, English at `/en/`).

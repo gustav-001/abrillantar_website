@@ -46,6 +46,7 @@ p { margin: 0 0 1em; }
 .site-nav a { color: var(--ink); text-decoration: none; font-weight: 500; font-size: .95rem; }
 .site-nav a:hover { color: var(--blue); }
 .site-nav a.btn { color: var(--white); }
+.site-nav a.lang { font-weight: 700; font-size: .85rem; letter-spacing: .06em; color: var(--ink-soft); }
 .nav-toggle { display: none; background: none; border: 0; width: 44px; height: 44px; cursor: pointer; position: relative; }
 .nav-toggle-bar, .nav-toggle-bar::before, .nav-toggle-bar::after { content: ""; position: absolute; left: 10px; width: 24px; height: 2px; background: var(--ink); transition: transform .2s, opacity .2s; }
 .nav-toggle-bar { top: 21px; }
