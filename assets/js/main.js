@@ -27,5 +27,23 @@ const closeBox = () => { box.hidden = true; boxImg.src = ''; };
 box.addEventListener('click', (e) => { if (e.target !== boxImg) closeBox(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) closeBox(); });
 
+// Dark mode button (the starting theme is set by the script in <head>)
+const root = document.documentElement;
+const themeBtn = document.querySelector('.theme-toggle');
+const syncThemeBtn = () => themeBtn.setAttribute('aria-pressed', root.dataset.theme === 'dark');
+themeBtn.addEventListener('click', () => {
+  const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  root.dataset.theme = next;
+  try { localStorage.setItem('theme', next); } catch (e) {}
+  syncThemeBtn();
+});
+// Follow the device setting while the visitor hasn't picked a theme
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (err) {}
+  if (!saved) { root.dataset.theme = e.matches ? 'dark' : 'light'; syncThemeBtn(); }
+});
+syncThemeBtn();
+
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
