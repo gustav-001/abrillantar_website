@@ -17,6 +17,7 @@
       try { t = localStorage.getItem('theme'); } catch (e) {}
       if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
     })();
   </script>
 
@@ -84,6 +85,13 @@
 
   <!-- HERO -->
   <section class="hero">
+    <div class="wipe" aria-hidden="true">
+      <div class="wipe-dirt"></div>
+      <div class="wipe-blade">
+        <div class="wipe-channel"></div><div class="wipe-rubber"></div><div class="wipe-foam"></div>
+        <svg class="wipe-handle" viewBox="0 0 64 236"><defs><linearGradient id="sqDark" x1="0" x2="1"><stop offset="0" stop-color="#14181c"/><stop offset=".45" stop-color="#4b545d"/><stop offset=".6" stop-color="#2c3238"/><stop offset="1" stop-color="#0e1114"/></linearGradient><linearGradient id="sqMetal" x1="0" x2="1"><stop offset="0" stop-color="#6f7a85"/><stop offset=".4" stop-color="#f2f5f7"/><stop offset=".7" stop-color="#aab4bd"/><stop offset="1" stop-color="#5d6771"/></linearGradient><linearGradient id="sqGrip" x1="0" x2="1"><stop offset="0" stop-color="#062c52"/><stop offset=".3" stop-color="#0b6cc0"/><stop offset=".5" stop-color="#3aa8f0"/><stop offset=".72" stop-color="#0a63b2"/><stop offset="1" stop-color="#05254a"/></linearGradient><clipPath id="sqGripClip"><path d="M21 76C17 105 16 128 19 146C21 164 18 190 20 214H44C46 190 43 164 45 146C48 128 47 105 43 76Z"/></clipPath></defs><rect x="4" y="0" width="56" height="30" rx="5" fill="url(#sqDark)"/><rect x="4" y="12" width="56" height="2" fill="#fff" opacity=".12"/><circle cx="32" cy="15" r="5" fill="url(#sqMetal)" stroke="#2a3036"/><path d="M28.5 15h7" stroke="#3a4148" stroke-width="1.6" stroke-linecap="round"/><path d="M18 30h28l-5 40H23z" fill="url(#sqDark)"/><rect x="21" y="66" width="22" height="10" rx="2" fill="url(#sqMetal)"/><path d="M21 76C17 105 16 128 19 146C21 164 18 190 20 214H44C46 190 43 164 45 146C48 128 47 105 43 76Z" fill="url(#sqGrip)"/><g clip-path="url(#sqGripClip)" stroke="#00142d" stroke-opacity=".35" stroke-width="1.6"><path d="M14 88h36"/><path d="M14 96h36"/><path d="M14 104h36"/><path d="M14 112h36"/><path d="M14 120h36"/><path d="M14 128h36"/><path d="M14 136h36"/><path d="M14 144h36"/><path d="M14 152h36"/><path d="M14 160h36"/><path d="M14 168h36"/><path d="M14 176h36"/><path d="M14 184h36"/><path d="M14 192h36"/><path d="M14 200h36"/><path d="M14 208h36"/></g><path d="M23 82C20 108 19.5 128 22 146" stroke="#fff" stroke-opacity=".35" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="19" y="210" width="26" height="22" rx="8" fill="url(#sqDark)"/><circle cx="32" cy="222" r="3.5" fill="#05080a"/></svg>
+      </div>
+    </div>
     <div class="container hero-inner">
       <p class="eyebrow">Window cleaning · East Flanders</p>
       <h1>For businesses, industry and homes.</h1>
