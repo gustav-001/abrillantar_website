@@ -230,11 +230,10 @@ p { margin: 0 0 1em; }
 .person a { font-weight: 600; text-decoration: none; }
 .person a.wa { color: var(--wa); font-size: .92rem; }
 /* Email + address in one compact bar */
-.contact-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 2.5rem; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.5rem; background: var(--surface); }
+.contact-bar { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; align-items: center; gap: .8rem 2.5rem; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.5rem; background: var(--surface); }
 .contact-bar p { margin: 0; color: var(--ink-soft); }
 .contact-bar a, .contact-bar p { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .5rem; }
 .contact-bar a { font-weight: 600; text-decoration: none; }
-.contact-bar p a { margin-left: .4rem; }
 .contact-icon { width: 20px; height: 20px; color: var(--accent); flex: none; }
 
 /* Footer */
